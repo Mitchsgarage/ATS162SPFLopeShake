@@ -1,0 +1,24 @@
+LopeShake License
+Copyright (c) 2026 Driven to DIY Mitch. All rights reserved.
+
+LopeShake is free to use under these terms.
+
+You may:
+- install and use LopeShake at no cost
+- show it in videos, streams and screenshots, including ones that earn money
+- link to the official LopeShake download page
+
+You may not, without written permission:
+- sell LopeShake or charge for access to it
+- upload it to other sites or include it in mod packs
+- share modified versions of it
+- claim it as your own work
+
+These terms do not limit any rights you have by law that cannot be waived.
+Third-party material is covered by its own license. See
+THIRD-PARTY-NOTICES.txt.
+
+LOPESHAKE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. TO THE EXTENT ALLOWED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY CLAIM,
+DAMAGE OR LOSS ARISING FROM LOPESHAKE OR ITS USE, INCLUDING GAME CRASHES, LOST
+SAVE DATA OR ACTION TAKEN AGAINST AN ONLINE ACCOUNT.
